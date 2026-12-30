@@ -7,7 +7,7 @@ module.exports = {
     return i.reply({
       flags: MessageFlags.Ephemeral,
       embeds: [embed('Comment jouer',
-        '`/battle` : ouvrir les inscriptions\n`/stop` : l’annuler\n`/classement` : le top 10\n\nInscris-toi, attends le lancement, envoie ton image en privé à chaque manche. La moins votée est éliminée (personne en cas d’égalité). 2 manches sans image = éliminé.')],
+        '`/battle` : ouvrir les inscriptions\n`/stop` : l’annuler\n`/classement` : le top 10\n\nInscris-toi, attends le lancement, envoie ton image en privé à chaque manche. La moins votée est éliminée (personne en cas d’égalité). 2 manches sans image = éliminé.\nLe gagnant est celui qui reste le dernier en jeu.\nQuand t\'es éliminé, tu ne peux plus envoyer d\'image mais tu peux toujours voter. Alors n\'abandonne pas les autres après ton élimination'),],
     });
   },
 };
